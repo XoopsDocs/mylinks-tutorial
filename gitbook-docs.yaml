@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS MyLinks Tutorial
+  structure:
+    - type: space
+      key: space-mylinks-tutorial
+      title: XOOPS MyLinks Tutorial
+      path: mylinks-tutorial
+      default: true
+      content:
+        directory: ./
